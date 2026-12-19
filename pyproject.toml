@@ -1,0 +1,25 @@
+[project]
+name = "networks-david-knickerbocker"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "SanSanychSeva", email = "asevastyanov@yandex.ru" }
+]
+requires-python = "==3.10.14"
+dependencies = [
+    "karateclub>=1.3.3",
+    "matplotlib>=3.8.4",
+    "networkx>=2.6.3",
+    "numpy>=1.22.4",
+    "pandas>=1.3.5",
+    "scikit-learn>=1.7.2",
+    "scikit-network>=0.33.5",
+]
+
+[project.scripts]
+networks-david-knickerbocker = "networks_david_knickerbocker:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
